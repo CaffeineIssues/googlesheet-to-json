@@ -6,10 +6,9 @@ const {
     const data =
         await parseSheet({
             url:
-                "https://docs.google.com/spreadsheets/d/1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms/edit?gid=0#gid=0",
+                "https://docs.google.com/spreadsheets/d/1xAXbkeaN_HxE0KY_jv7yZlv4MyeH_yOupSr7DXbCEVo/edit?usp=sharing",
             tabs: [
                 "Sheet1",
-                "Sheet2",
             ],
         });
 
