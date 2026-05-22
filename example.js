@@ -1,6 +1,6 @@
 const {
     parseSheet,
-} = require("./src");
+} = require("bigsheet-to-json");
 
 (async () => {
     const data =

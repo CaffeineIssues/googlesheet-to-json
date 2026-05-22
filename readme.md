@@ -1,8 +1,8 @@
-# googlesheet-to-json
+# bigsheet-to-json
 
 Convert **public Google Sheets** into structured JSON.
 
-`googlesheet-to-json` reads one or more worksheets from a Google Sheet URL and converts rows into arrays of objects using the **first row as headers**.
+`bigsheet-to-json` reads one or more worksheets from a Google Sheet URL and converts rows into arrays of objects using the **first row as headers**.
 
 No browser automation. No Playwright. No authentication required for public sheets.
 
@@ -27,7 +27,7 @@ No browser automation. No Playwright. No authentication required for public shee
 ## Installation
 
 ```bash
-npm install googlesheet-to-json
+npm install bigsheet-to-json
 ```
 
 ---
@@ -37,7 +37,7 @@ npm install googlesheet-to-json
 ```js
 const { parseSheet } =
     require(
-        "googlesheet-to-json"
+        "bigsheet-to-json"
     );
 
 (async () => {
@@ -332,7 +332,7 @@ const {
     parseSheet,
 } =
 require(
-    "googlesheet-to-json"
+    "bigsheet-to-json"
 );
 
 (async () => {
